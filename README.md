@@ -24,7 +24,6 @@ completed in a single playthrough — plus a few liberties of my own.
 |---|---|
 | **Linux desktop** | One command — see [below](#installing-on-linux); it picks the right binary for your machine on its own. Taking it straight from [Releases](../../releases) works too: the file name ends in `linux-x86_64` (most PCs) or `linux-arm64` (Raspberry Pi and other ARM machines) |
 | **Android** | [Releases](../../releases) — APK, sideload it |
-| **iOS / iPadOS** | **On request.** Email **ricciolinotop@gmail.com** to be added to the TestFlight internal testing group. There are no plans to put it on the App Store |
 
 > **This repository holds only the builds.** The source lives in a separate repository,
 > private for the moment — I still have things I want to try on it, some of them fairly
@@ -50,7 +49,6 @@ account and no sign-in, and it reads and writes nothing but its own save folder.
 |---|---|
 | **Linux desktop** | **x86_64** or **arm64**, with **glibc** — not musl systems such as Alpine |
 | **Android** | **5.0** or newer, on a **64-bit ARM** device — any phone from the last decade |
-| **iOS / iPadOS** | **15.0** or newer |
 
 Two things apply everywhere:
 
@@ -182,7 +180,7 @@ Elite Four, the post-game — is there and finished.
 | **Resolution** | 150×155 px viewport, 144×144 play area, 16 px tiles, nearest-neighbour |
 | **Content** | 220 maps · 152 species · 177 moves · full EN/IT localisation |
 | **Input** | Keyboard, touch and USB gamepad — every feature works on all three |
-| **Platforms** | Linux desktop (x86_64 · arm64), Android (arm64-v8a), iOS |
+| **Platforms** | Linux desktop (x86_64 · arm64), Android (arm64-v8a) |
 
 Builds are produced **by hand, on my own machines** — no CI, no hosted runners. Each
 release is tagged, and the tag carries its own notes.
